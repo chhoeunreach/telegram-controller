@@ -1,0 +1,15 @@
+[Unit]
+Description=Telegram CRM Laravel Event Consumer
+After=network-online.target
+Wants=network-online.target
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/telegram-crm
+ExecStart=/usr/bin/php artisan crm:consume-events
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,10 @@
+**/.env
+**/.venv/
+**/private_sessions/
+**/*.session
+**/*.session-journal
+**/node_modules/
+**/dist/
+**/*.tsbuildinfo
+**/__pycache__/
+**/*.pyc

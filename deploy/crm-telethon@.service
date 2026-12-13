@@ -1,0 +1,17 @@
+[Unit]
+Description=Telegram CRM MTProto Worker account %i
+After=network-online.target
+Wants=network-online.target
+[Service]
+Type=simple
+User=telegramcrm
+Group=telegramcrm
+WorkingDirectory=/opt/telegram-crm/telethon
+EnvironmentFile=/etc/telegram-crm/telethon.env
+ExecStart=/opt/telegram-crm/telethon/.venv/bin/python worker.py --account-id %i
+Restart=on-failure
+RestartSec=15
+UMask=0077
+NoNewPrivileges=true
+[Install]
+WantedBy=multi-user.target

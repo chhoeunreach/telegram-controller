@@ -1,0 +1,6 @@
+telethon>=1.36,<2
+redis>=5,<7
+python-dotenv>=1,<2
+mysql-connector-python>=9,<11
+aiohttp>=3.10,<4
+qrcode>=8,<9
